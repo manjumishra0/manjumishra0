@@ -20,8 +20,8 @@ I'm a third-year Computer Science student specializing in Artificial Intelligenc
 
 - NLP Chatbot
 - Sales Forecasting
-- AI Text Generator
-- Bank Account Management System (OOP)
+- * [Hangman Game](https://github.com/manjumishra0/hangman-game-python) - A command-line Hangman game built with Python
+- * [Brick Breaker Game](https://github.com/manjumishra0/brick-breaker-java) - A Breakout-style game built with Java Swing
 
 ### 📚 Currently Learning
 
